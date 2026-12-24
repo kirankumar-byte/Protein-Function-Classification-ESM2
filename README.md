@@ -49,22 +49,7 @@ MKK...AA,enzyme
 MNN...VV,non_enzyme
 ```
 
-## What to explain in an interview
 
-- ESM-2 is a pretrained protein language model trained on protein sequences.
-- It maps a sequence to contextual representations (embeddings).
-- We use mean pooling over residue representations to obtain one vector per protein.
-- A Logistic Regression model learns to classify the embeddings.
-- The pretrained model is used for feature extraction; this project does **not** fine-tune ESM-2.
-- GPU acceleration applies to embedding extraction, not necessarily to Logistic Regression.
-
-## One-day plan
-
-1. Environment + run the demo (45–60 min).
-2. Understand tokenization, attention masks and mean pooling (60 min).
-3. Inspect embeddings and metrics (45 min).
-4. Replace demo data with a curated labelled dataset if available (2–3 hours).
-5. Write a short results section and push to GitHub (45 min).
 
 ## Limitations
 
