@@ -1,0 +1,16 @@
+Model: facebook/esm2_t6_8M_UR50D
+Device for embedding extraction: cpu
+Number of sequences: 20
+Embedding dimensions: 320
+Labels: enzyme, non_enzyme
+Holdout accuracy: 0.8333
+
+              precision    recall  f1-score   support
+
+      enzyme       0.75      1.00      0.86         3
+  non_enzyme       1.00      0.67      0.80         3
+
+    accuracy                           0.83         6
+   macro avg       0.88      0.83      0.83         6
+weighted avg       0.88      0.83      0.83         6
+
